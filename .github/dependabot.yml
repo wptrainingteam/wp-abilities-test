@@ -14,4 +14,4 @@ updates:
       interval: "weekly"
     # Raise all composer pull requests with assignees
     assignees:
-      - "GITHUB_USERNAME"
+      - "melbos"
